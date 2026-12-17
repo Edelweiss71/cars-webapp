@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; }
+body { margin: 0; padding: 18px; font: 16px/1.45 system-ui, sans-serif; color: var(--tg-theme-text-color, #222); background: var(--tg-theme-bg-color, #f5f6f7); }
+.container { max-width: 720px; margin: auto; }
+h1 { font-size: 24px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 12px; }
+.car { border: 1px solid var(--tg-theme-hint-color, #aaa); border-radius: 12px; padding: 14px; background: var(--tg-theme-secondary-bg-color, #fff); }
+.car button { width: 100%; padding: 10px; margin-top: 10px; border: 0; border-radius: 9px; color: white; background: var(--tg-theme-button-color, #2678d8); }
+.car small { display: block; opacity: .75; }
